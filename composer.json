@@ -1,0 +1,10 @@
+{
+    "name": "ha175-az/elearning-mongodb-php",
+    "description": "Plateforme e-learning - TP MongoDB / PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-mongodb": "*",
+        "mongodb/mongodb": "^1.15"
+    }
+}
